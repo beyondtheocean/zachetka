@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5fa;color:#212344;font:16px system-ui,sans-serif}
+main{max-width:840px;margin:auto;padding:0 20px}
+header,section,li,nav,form{display:flex;align-items:center;gap:14px}
+header,section{justify-content:space-between}
+header{padding:28px 0;font-size:21px}
+i{display:inline-block;font-style:normal;background:#5342cc;color:white;padding:3px 9px;border-radius:10px}
+time,footer{display:block;font-size:14px;color:#666983}
+section{background:linear-gradient(120deg,#302575,#6153dd);color:white;padding:32px;border-radius:22px}
+small{letter-spacing:2px;color:#dedaff}
+h1{font-size:clamp(26px,5vw,44px);margin:6px 0}
+#ring{display:grid;place-items:center;min-width:100px;aspect-ratio:1;background:radial-gradient(closest-side,#5447bf 82%,transparent 83%),conic-gradient(#98f6ca var(--percent),#ffffff30 0);border-radius:50%;font-size:24px}
+form,li{border:1px solid #e2e3ec;background:white;border-radius:16px;padding:18px}
+form{margin:18px 0 26px;align-items:end;flex-wrap:wrap}
+label{font-size:14px;font-weight:600;flex:auto}
+label:first-child{flex-grow:8}
+button,input{font:inherit;border-radius:9px;border:0;padding:0 14px;height:44px}
+form input{display:block;width:100%;border:1px solid #ced0e3;margin-top:6px;font-weight:400}
+button{cursor:pointer;background:transparent;color:#555978}
+form button,nav [aria-pressed=true]{background:#5244cb;color:white}
+button:hover{box-shadow:0 0 0 2px #aaa4ef}
+nav{gap:4px}
+nav button{height:36px;font-size:14px}
+ul{padding:0}
+li{margin:10px 0;gap:12px}
+li div{flex:1;overflow-wrap:anywhere}
+li time{margin-top:4px}
+li input{accent-color:#237959;width:21px;height:21px;cursor:pointer}
+li button{font-size:24px;padding:0 7px}
+li span{font-size:13px;padding:6px 9px;border-radius:8px;background:#eeeaff;color:#4636b1}
+.done span{background:#dcf6eb;color:#15624c}
+.urgent span{background:#fff1de;color:#924704}
+p{color:#95211d}
+footer{text-align:center;padding:12px}
+@media(max-width:540px){main{padding:0 10px}section{padding:19px}li{padding:10px;gap:5px}li span{font-size:11px}form button,label{width:100%}header time{font-size:12px}#ring{min-width:78px;font-size:19px}}
