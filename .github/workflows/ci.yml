@@ -1,0 +1,29 @@
+name: Сборка и проверка
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Windows, X64, zachetka]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Версия Node.js
+        run: node --version
+      - name: Модульные тесты
+        run: node --test
+      - name: Сборка
+        run: node build.js
+      - name: Запуск сайта и HTTP-проверка
+        run: node smoke.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zachetka
+          path: dist/
+          if-no-files-found: error
