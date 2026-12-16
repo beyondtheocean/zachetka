@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зачётка | План сдачи</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><strong><i>✓</i> Зачётка</strong><time></time></header>
+<section>
+<div><small>МОЙ СЕМЕСТР</small><h1>План сдачи</h1><span id="summary"></span></div>
+<b id="ring"></b>
+</section>
+<form>
+<label>Работа<input name="title" required maxlength="80" placeholder="Например, защита курсовой"></label>
+<label>Срок сдачи<input name="due" type="date" required></label>
+<button>+ Добавить</button>
+</form>
+<p role="alert"></p>
+<nav><button aria-pressed="true">Все</button><button>В работе</button><button>Сданы</button></nav>
+<ul></ul>
+<template><li><input type="checkbox"><div><strong></strong><time></time></div><span></span><button title="Удалить">×</button></li></template>
+<footer>Данные хранятся в этом браузере</footer>
+</main>
+<script type="module" src="app.js"></script>
+</html>
