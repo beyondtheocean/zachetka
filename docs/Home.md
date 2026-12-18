@@ -7,6 +7,6 @@
 | [Руководство](Guide.md) | Как добавить работу и проверить срок |
 | [Устройство приложения](Architecture.md) | Где хранятся данные и как считается прогресс |
 | [Квартальный план](Roadmap.md) | Что передают друг другу три команды |
-| [Сборка и выпуск](Delivery.md) | Как проверить версию перед показом |
+| [Сборка и выпуск](Delivery.md) | Как собрать и проверить приложение |
 
 [Исходный код](https://github.com/beyondtheocean/zachetka) · [Канбан](https://github.com/users/beyondtheocean/projects/2) · [Все задачи](https://github.com/beyondtheocean/zachetka/issues?q=is%3Aissue)
